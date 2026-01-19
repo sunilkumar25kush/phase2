@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#488675;
+    color:white;
+    font-family: Arial, sans-serif;
+}
+
+
+h1{
+    color:black;
+    text-align:center;
+    font-size: 40px;
+    text-transform: uppercase;
+    padding-bottom: 7px;
+    margin-bottom: 20px;
+}
+
+h2{
+    color:black;
+    text-align:center;
+    font-size: 40px;
+    text-transform: uppercase;
+    padding-bottom: 7px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+
+p{
+    font-size: 20px;
+    padding-bottom:7px;
+    margin-bottom: 7px;
+}
+
+
+.firsp{
+    color: yellow;
+    font-size: 25px;
+    padding-bottom:7px;
+    text-align:center;
+    margin-bottom: 30px;
+}
+
+
+/* COURSE CARDS - Using adjacent sibling combinators */
+body > h3 {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 2px solid #2c5f4f;
+    border-radius: 15px 15px 0 0;
+    padding: 20px 25px 15px 25px;
+    margin: 0 auto;
+    margin-top: 30px;
+    max-width: 400px;
+    text-align: center;
+    color: yellow;
+    font-size: 28px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.course{
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 2px solid #2c5f4f;
+    border-top: none;
+    border-radius: 0 0 15px 15px;
+    padding: 15px 25px 25px 25px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    max-width: 400px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body > h3:hover,
+body > h3:hover + p.course {
+    transform: scale(1.05);
+    transition: ease 5s ;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+
+/* FLEXBOX LAYOUT FOR MAINDIV */
+.maindiv{
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content:center;
+    padding: 20px;
+    font-size: 25px;
+    list-style: none;
+}
+
+.maindiv > div {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 2px solid #2c5f4f;
+    border-radius: 10px;
+    padding: 15px 25px;
+   
+    text-align: center;
+    transition: all 0.3s ease;
+    /* transition: transform 0.3s ease-in, background-color 0.3s ease; */
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.maindiv > div:hover{
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.15);                        
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.maindiv li {
+    color: white;
+}
+
+.maindiv > div:hover li {
+    color: yellow;
+}
+
+
+section {
+    margin: 40px 20px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+section ul {
+    list-style-position: inside;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.list{
+   text-align: center;
+   font-size: 25px;
+   margin-bottom: 15px;
+   transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.list:hover{
+    transform: scale(1.05);
+    color: yellow;
+}
+
+
+/* FLEXBOX LAYOUT FOR NAVIGATION LINKS */
+nav {
+    margin-top: 50px;
+    padding: 30px 20px;
+}
+
+.link{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    font-size: 25px;
+    justify-content: center;
+    list-style: none;
+}
+
+.link li {
+    flex-basis: 200px;
+}
+
+.link a {
+    display: block;
+    color: white;
+    text-decoration: dotted; /*padhna h*/
+    padding: 15px 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    /* border: 2px solid #2c5f4f; */
+    border-width: 2px;
+    border-style:solid;
+    border-color:#2c5f4f;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.link a:hover{
+    transform: scale(1.1);
+    color: yellow;
+    background-color: rgb(223, 21, 21);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}

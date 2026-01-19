@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #488675;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 2px solid #2c5f4f;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+.product-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-content {
+    text-align: center;
+}
+
+.product-name {
+    font-size: 28px;
+    color: yellow;
+    margin-bottom: 15px;
+}
+
+.product-description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.product-price {
+    font-size: 25px;
+    color: white;
+}
+
+.add-to-cart-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 2px solid #2c5f4f;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.add-to-cart-btn:hover {
+    transform: scale(1.1);
+    color: yellow;
+    background-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+@media screen and (max-width: 768px) {
+    .product-image {
+        height: 200px;
+    }
+
+    .product-name {
+        font-size: 24px;
+    }
+
+    .product-description {
+        font-size: 16px;
+    }
+
+    .product-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-price {
+        font-size: 22px;
+    }
+
+    .add-to-cart-btn {
+        width: 100%;
+        font-size: 16px;
+    }
+}
